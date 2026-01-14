@@ -1,0 +1,14 @@
+{
+  "name": "mv",
+  "module": "index.ts",
+  "type": "module",
+  "bin": {
+    "mv": "./index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
